@@ -1,0 +1,43 @@
+LINUX FILE SYSTEM REPORT
+======================================================================
+
+Path: test_data/documents
+Type: Directory
+Size: 4096 bytes
+Owner: yeldarskiy
+Group: yeldarskiy
+Permissions: drwxrwxr-x
+Last modified: 2026-11-26 21:55:14
+----------------------------------------------------------------------
+Path: test_data/projects
+Type: Directory
+Size: 4096 bytes
+Owner: yeldarskiy
+Group: yeldarskiy
+Permissions: drwxrwxr-x
+Last modified: 2026-11-26 21:55:07
+----------------------------------------------------------------------
+Path: test_data/images
+Type: Directory
+Size: 4096 bytes
+Owner: yeldarskiy
+Group: yeldarskiy
+Permissions: drwxrwxr-x
+Last modified: 2026-11-26 21:55:26
+----------------------------------------------------------------------
+Path: test_data/documents/document.txt
+Type: File
+Size: 25 bytes
+Owner: yeldarskiy
+Group: yeldarskiy
+Permissions: -rw-rw-r--
+Last modified: 2026-11-26 21:55:14
+----------------------------------------------------------------------
+Path: test_data/images/image.txt
+Type: File
+Size: 19 bytes
+Owner: yeldarskiy
+Group: yeldarskiy
+Permissions: -rw-rw-r--
+Last modified: 2026-11-26 21:55:26
+----------------------------------------------------------------------
