@@ -1,0 +1,5 @@
+2026-11-27 16:49:53 | user=yeldarskiy | action=PING | result="PONG"
+2026-11-27 16:49:54 | user=yeldarskiy | action=STATUS | result={"status": "RUNNING", "pid": 2656, "time": "2026-11-27T16:49:54"}
+2026-11-27 16:49:54 | user=yeldarskiy | action=USER | result="yeldarskiy"
+2026-11-27 16:49:54 | user=yeldarskiy | action=INVALID | result="ERROR: UNKNOWN COMMAND"
+2026-11-27 16:49:55 | user=yeldarskiy | action=EXIT | result="GOODBYE"
