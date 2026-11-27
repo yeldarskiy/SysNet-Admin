@@ -1,0 +1,79 @@
+{
+  "timestamp": "2026-11-27T17:27:43",
+  "hostname": "yeldarbazarbay",
+  "interfaces": [
+    {
+      "name": "lo",
+      "state": "UNKNOWN",
+      "mac": "00:00:00:00:00:00",
+      "ipv4": [
+        {
+          "ip": "127.0.0.1",
+          "prefix": 8,
+          "mask": "255.0.0.0"
+        }
+      ]
+    },
+    {
+      "name": "enp0s1",
+      "state": "UP",
+      "mac": "6a:a0:8f:99:a6:92",
+      "ipv4": [
+        {
+          "ip": "192.168.64.2",
+          "prefix": 24,
+          "mask": "255.255.255.0"
+        }
+      ]
+    }
+  ],
+  "default_gateway": {
+    "gateway": "192.168.64.1",
+    "interface": "enp0s1"
+  },
+  "listening_tcp_ports": [
+    22,
+    53,
+    631,
+    5050,
+    9843
+  ],
+  "sysnet_tcp_5050": "OPEN",
+  "osi_tcp_ip_layers": [
+    {
+      "osi": "7 - Application",
+      "tcp_ip": "Application",
+      "example": "STATUS, FILES, USERS, JSON"
+    },
+    {
+      "osi": "6 - Presentation",
+      "tcp_ip": "Application",
+      "example": "UTF-8, JSON encoding"
+    },
+    {
+      "osi": "5 - Session",
+      "tcp_ip": "Application",
+      "example": "TCP connection handling"
+    },
+    {
+      "osi": "4 - Transport",
+      "tcp_ip": "Transport",
+      "example": "TCP port 5050"
+    },
+    {
+      "osi": "3 - Network",
+      "tcp_ip": "Internet",
+      "example": "IPv4, routing"
+    },
+    {
+      "osi": "2 - Data Link",
+      "tcp_ip": "Network Access",
+      "example": "Network interface"
+    },
+    {
+      "osi": "1 - Physical",
+      "tcp_ip": "Network Access",
+      "example": "Virtual network adapter"
+    }
+  ]
+}
